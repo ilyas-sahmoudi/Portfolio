@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilyas Sahmoudi · Cybersécurité & IA</title>
+<meta name="claude:search" content="Portfolio personnel d'un étudiant en ingénierie logicielle orienté cybersécurité et IA. On y voit ses projets, ses compétences, son parcours et une offre de création de sites web. Page sombre bleu nuit avec photo, cartes de projets et boutons de contact. Aussi appelé site CV ou page personnelle.">
+<meta name="description" content="Portfolio d'Ilyas Sahmoudi, étudiant en ingénierie logicielle orienté cybersécurité et IA. Projets, compétences et création de sites web.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1726;--panel:#10233A;--line:#1E3A5A;--ink:#E8EEF5;--muted:#A9B8C9;--accent:#5CC8DE;--accent2:#8FD3E4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+a{color:var(--accent2);text-decoration:none}a:hover{color:#fff}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,23,38,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;color:#fff}
+.links{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}
+.links a{color:var(--muted)}.links a:hover{color:#fff}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.15;margin:0}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:10px}
+h2{font-size:32px;margin-bottom:28px}
+.hero{display:flex;align-items:center;gap:48px;flex-wrap:wrap;padding:88px 0}
+.hero img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid var(--accent);flex-shrink:0}
+.hero-text{flex:1 1 420px}
+.hero h1{font-size:52px;margin-bottom:12px}
+.hero p{color:var(--muted);font-size:18px;max-width:620px;margin:0 0 24px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;font-size:15px}
+.btn.primary{background:var(--accent);color:#06202A}.btn.primary:hover{background:#fff;color:#06202A}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}.btn.ghost:hover{border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.card h3{font-size:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:12.5px;padding:4px 10px;border-radius:999px;background:#163250;color:var(--accent2)}
+.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
+.card li{margin-bottom:4px}
+.card .more{margin-top:auto;font-weight:600;font-size:15px}
+.stat{font-family:'Space Grotesk',sans-serif;font-size:15px;color:#fff;background:#163250;border-radius:10px;padding:10px 14px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.skills h3{font-size:16px;color:var(--accent2);margin-bottom:8px}
+.skills p{margin:0;color:var(--muted);font-size:15px}
+.timeline{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.row strong{color:#fff}.row span{color:var(--muted)}
+.status{font-size:12.5px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.contact{text-align:center}
+.contact p{color:var(--muted);max-width:560px;margin:0 auto 24px}
+.contact .btns{justify-content:center}
+footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (max-width:640px){.hero{padding:56px 0;gap:28px}.hero h1{font-size:38px}.hero img{width:150px;height:150px}h2{font-size:26px}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">Ilyas Sahmoudi</a><div class="links"><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#services">Services</a><a href="#contact">Contact</a></div></div></nav>
+
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<img src="photo.jpg" alt="Portrait d'Ilyas Sahmoudi">
+<div class="hero-text">
+<div class="eyebrow">Cybersécurité · Intelligence artificielle · Web</div>
+<h1>Ilyas Sahmoudi</h1>
+<p>Étudiant en 3e année d'Ingénierie Logicielle à l'ESISA (Fès). Je construis des outils qui détectent les attaques et des applications web sécurisées. Objectif : un Master en cybersécurité et IA en France en 2027.</p>
+<div class="btns"><a class="btn primary" href="#projets">Voir mes projets</a><a class="btn ghost" href="#contact">Me contacter</a></div>
+</div>
+</div>
+</div>
+
+<section id="projets"><div class="wrap">
+<div class="eyebrow">Projets</div>
+<h2>Ce que j'ai construit</h2>
+<div class="grid">
+<article class="card">
+<h3>Log Analyzer : détection d'attaques SSH</h3>
+<div class="tags"><span class="tag">Python</span><span class="tag">Regex</span><span class="tag">API</span><span class="tag">Cybersécurité</span></div>
+<div class="stat">16 357 tentatives échouées analysées, venant de 91 pays</div>
+<ul>
+<li>Pipeline d'analyse des logs auth.log : ingestion, traitement, dashboard</li>
+<li>Détection du brute force et des utilisateurs invalides</li>
+<li>Géolocalisation des IP attaquantes, avec cache et mode hors ligne</li>
+</ul>
+<a class="more" href="https://github.com/ilyas-sahmoudi/log_analyser_code">Voir le code sur GitHub →</a>
+</article>
+<article class="card">
+<h3>Gestion des étudiants : application web MERN</h3>
+<div class="tags"><span class="tag">MongoDB</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">Node.js</span></div>
+<ul>
+<li>API REST complète (CRUD) avec Express et Mongoose</li>
+<li>Mots de passe hachés par bcrypt et validation des entrées</li>
+<li>Gestion des erreurs HTTP et tests de l'API avec Postman</li>
+<li>Secrets hors du dépôt (.env)</li>
+</ul>
+<a class="more" href="https://github.com/ilyas-sahmoudi/gestion_etudiants_mern">Voir le code sur GitHub →</a>
+</article>
+</div>
+</div></section>
+
+<section id="competences"><div class="wrap">
+<div class="eyebrow">Compétences</div>
+<h2>Mes outils</h2>
+<div class="skills">
+<div><h3>Langages</h3><p>Python, Java, C, C++, C#, JavaScript, SQL, R</p></div>
+<div><h3>Web</h3><p>HTML/CSS, React, Node.js, Express, MongoDB, API REST</p></div>
+<div><h3>Systèmes et réseaux</h3><p>Linux (Kali), Unix, terminal, modèle OSI / TCP-IP</p></div>
+<div><h3>Bases de données</h3><p>PostgreSQL, MariaDB, SQL Server, MongoDB</p></div>
+<div><h3>Outils</h3><p>Git/GitHub, Postman, Vercel, VS Code, Figma</p></div>
+<div><h3>Langues</h3><p>Arabe (maternelle), Français (B2), Anglais (B1)</p></div>
+</div>
+</div></section>
+
+<section id="parcours"><div class="wrap">
+<div class="eyebrow">Parcours</div>
+<h2>Formation et apprentissage</h2>
+<div class="timeline">
+<div class="row"><strong>Cycle Licence en Ingénierie Logicielle · ESISA, Fès</strong><span>2024 – 2027</span></div>
+<div class="row"><strong>Baccalauréat Sciences Physiques</strong><span>2024</span></div>
+<div class="row"><strong>TryHackMe : parcours Cyber Security 101</strong><span class="status">En cours</span></div>
+<div class="row"><strong>Cisco : Introduction to Cybersecurity</strong><span class="status">En cours</span></div>
+<div class="row"><strong>Membre d'Enactus ESISA et du club d'orientation Future Élite</strong><span>2026</span></div>
+</div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="eyebrow">Services</div>
+<h2>Je crée votre site web</h2>
+<div class="grid">
+<article class="card"><h3>Site vitrine</h3><ul><li>Restaurants, salons, boutiques, cabinets</li><li>Adapté au téléphone</li><li>Mise en ligne et nom de domaine</li></ul></article>
+<article class="card"><h3>Application web</h3><ul><li>Réservations, gestion de clients, tableaux de bord</li><li>Connexion sécurisée et base de données</li><li>Stack MERN</li></ul></article>
+</div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<div class="eyebrow">Contact</div>
+<h2>Travaillons ensemble</h2>
+<p>Pour un stage, une alternance ou un projet de site web, écrivez-moi.</p>
+<div class="btns">
+<a class="btn primary" href="mailto:ilyassahmoudi.eng@gmail.com">ilyassahmoudi.eng@gmail.com</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/ilyas-sahmoudi-a7574a451">LinkedIn</a>
+<a class="btn ghost" href="https://github.com/ilyas-sahmoudi">GitHub</a>
+</div>
+</div></section>
+</main>
+<footer>© 2026 Ilyas Sahmoudi · Fès, Maroc</footer>
+</body>
+</html>
