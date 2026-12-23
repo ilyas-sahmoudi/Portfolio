@@ -55,10 +55,16 @@ h2{font-size:32px;margin-bottom:28px}
 footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media (max-width:640px){.hero{padding:56px 0;gap:28px}.hero h1{font-size:38px}.hero img{width:150px;height:150px}h2{font-size:26px}section{padding:52px 0}}
+.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;color:var(--muted);font:600 12.5px Inter,sans-serif;padding:4px 10px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--accent);color:#06202A}
+.lang button:hover{color:#fff}.lang button[aria-pressed="true"]:hover{color:#06202A}
+.links{margin-left:auto}
+@media (max-width:640px){.links{order:3;width:100%;margin-left:0;gap:16px}.lang{order:2}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="#top">Ilyas Sahmoudi</a><div class="links"><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#services">Services</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><a class="logo" href="#top">Ilyas Sahmoudi</a><div class="links"><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#services">Services</a><a href="#contact">Contact</a></div><div class="lang" role="group" aria-label="Language / Langue"><button type="button" data-lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div></div></nav>
 
 <main id="top">
 <div class="wrap">
@@ -150,5 +156,28 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
 </div></section>
 </main>
 <footer>© 2026 Ilyas Sahmoudi · Fès, Maroc</footer>
+<script>
+(function(){
+var EN={"Projets": "Projects", "Compétences": "Skills", "Parcours": "Background", "Cybersécurité · Intelligence artificielle · Web": "Cybersecurity · Artificial intelligence · Web", "Étudiant en 3e année d'Ingénierie Logicielle à l'ESISA (Fès). Je construis des outils qui détectent les attaques et des applications web sécurisées. Objectif : un Master en cybersécurité et IA en France en 2027.": "3rd-year Software Engineering student at ESISA (Fès). I build tools that detect attacks and secure web apps. My goal: a Master's in cybersecurity and AI in France in 2027.", "Voir mes projets": "See my projects", "Me contacter": "Contact me", "Ce que j'ai construit": "What I've built", "Log Analyzer : détection d'attaques SSH": "Log Analyzer: SSH attack detection", "Cybersécurité": "Cybersecurity", "16 357 tentatives échouées analysées, venant de 91 pays": "16,357 failed attempts analyzed, from 91 countries", "Pipeline d'analyse des logs auth.log : ingestion, traitement, dashboard": "Analysis pipeline for auth.log files: ingestion, processing, dashboard", "Détection du brute force et des utilisateurs invalides": "Detection of brute force and invalid users", "Géolocalisation des IP attaquantes, avec cache et mode hors ligne": "Geolocation of attacking IPs, with a cache and an offline mode", "Voir le code sur GitHub →": "See the code on GitHub →", "Gestion des étudiants : application web MERN": "Student Management: MERN web app", "API REST complète (CRUD) avec Express et Mongoose": "Full REST API (CRUD) with Express and Mongoose", "Mots de passe hachés par bcrypt et validation des entrées": "Passwords hashed with bcrypt and input validation", "Gestion des erreurs HTTP et tests de l'API avec Postman": "HTTP error handling and API tests with Postman", "Secrets hors du dépôt (.env)": "Secrets kept out of the repo (.env)", "Mes outils": "My tools", "Langages": "Languages", "HTML/CSS, React, Node.js, Express, MongoDB, API REST": "HTML/CSS, React, Node.js, Express, MongoDB, REST API", "Systèmes et réseaux": "Systems and networks", "Linux (Kali), Unix, terminal, modèle OSI / TCP-IP": "Linux (Kali), Unix, terminal, OSI / TCP-IP model", "Bases de données": "Databases", "Outils": "Tools", "Langues": "Languages", "Arabe (maternelle), Français (B2), Anglais (B1)": "Arabic (native), French (B2), English (B1)", "Formation et apprentissage": "Education and learning", "Cycle Licence en Ingénierie Logicielle · ESISA, Fès": "Bachelor's degree in Software Engineering · ESISA, Fès", "Baccalauréat Sciences Physiques": "High school diploma in Physical Sciences", "TryHackMe : parcours Cyber Security 101": "TryHackMe: Cyber Security 101 path", "En cours": "In progress", "Cisco : Introduction to Cybersecurity": "Cisco: Introduction to Cybersecurity", "Membre d'Enactus ESISA et du club d'orientation Future Élite": "Member of Enactus ESISA and of the Future Élite orientation club", "Je crée votre site web": "I build your website", "Site vitrine": "Business website", "Restaurants, salons, boutiques, cabinets": "Restaurants, salons, shops, offices", "Adapté au téléphone": "Works well on phones", "Mise en ligne et nom de domaine": "Hosting and domain name", "Application web": "Web app", "Réservations, gestion de clients, tableaux de bord": "Bookings, customer management, dashboards", "Connexion sécurisée et base de données": "Secure login and database", "Réserver un appel de 15 min": "Book a 15-min call", "Travaillons ensemble": "Let's work together", "Pour un stage, une alternance ou un projet de site web, écrivez-moi.": "For an internship, a work-study program or a website project, write to me.", "Réserver un appel": "Book a call", "© 2026 Ilyas Sahmoudi · Fès, Maroc": "© 2026 Ilyas Sahmoudi · Fès, Morocco"}, M={"title_fr": "Ilyas Sahmoudi · Cybersécurité & IA", "title_en": "Ilyas Sahmoudi · Cybersecurity & AI", "desc_en": "Portfolio of Ilyas Sahmoudi, software engineering student focused on cybersecurity and AI. Projects, skills and website creation.", "alt_en": "Portrait of Ilyas Sahmoudi"};
+var nodes=[], w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null), n;
+while((n=w.nextNode())){var t=n.nodeValue.trim(); if(EN[t]) nodes.push([n,n.nodeValue,n.nodeValue.replace(t,EN[t])]);}
+var meta=document.querySelector('meta[name=description]'), img=document.querySelector('.hero img');
+var fr={desc:meta?meta.content:'',alt:img?img.alt:''};
+function set(l){
+  nodes.forEach(function(x){x[0].nodeValue=(l==='en')?x[2]:x[1];});
+  document.documentElement.lang=l;
+  document.title=(l==='en')?M.title_en:M.title_fr;
+  if(meta)meta.content=(l==='en')?M.desc_en:fr.desc;
+  if(img)img.alt=(l==='en')?M.alt_en:fr.alt;
+  document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false');});
+  try{localStorage.setItem('lang',l);}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.lang);});});
+var q=(new URLSearchParams(location.search)).get('lang'), s=null;
+try{s=localStorage.getItem('lang');}catch(e){}
+var l=(q==='en'||q==='fr')?q:(s==='en'||s==='fr')?s:((navigator.language||'fr').toLowerCase().indexOf('fr')===0?'fr':'en');
+if(l==='en')set('en');
+})();
+</script>
 </body>
 </html>
