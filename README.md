@@ -1,5 +1,7 @@
-# Portfolio – Ilyas Sahmoudi
+# Portfolio - Ilyas Sahmoudi
 
-Site personnel : projets en cybersécurité et IA, compétences, parcours et création de sites web.
+My personal website: cybersecurity and AI projects, skills, background and web services.
 
-Site statique (HTML/CSS), sans dépendance. Ouvrir `index.html` dans un navigateur ou déployer sur Vercel / GitHub Pages.
+Live: [ilyassahmoudi-portfolio.vercel.app](https://ilyassahmoudi-portfolio.vercel.app)
+
+A static site (HTML/CSS) with no dependencies. Open `index.html` in a browser, or deploy it on Vercel or GitHub Pages.
