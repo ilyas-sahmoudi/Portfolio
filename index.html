@@ -4,180 +4,541 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ilyas Sahmoudi · Cybersécurité & IA</title>
-<meta name="claude:search" content="Portfolio personnel d'un étudiant en ingénierie logicielle orienté cybersécurité et IA. On y voit ses projets, ses compétences, son parcours et une offre de création de sites web. Page sombre bleu nuit avec photo, cartes de projets et boutons de contact. Aussi appelé site CV ou page personnelle.">
-<meta name="description" content="Portfolio d'Ilyas Sahmoudi, étudiant en ingénierie logicielle orienté cybersécurité et IA. Projets, compétences et création de sites web.">
+<meta name="description" content="Portfolio d'Ilyas Sahmoudi, étudiant en ingénierie logicielle orienté cybersécurité et IA. Projets, parcours et création de sites web.">
+<meta name="theme-color" content="#0B1726">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1726'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%235CC8DE'%3EIS%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ilyas Sahmoudi · Cybersecurity & AI">
+<meta property="og:description" content="Software engineering student at ESISA. Projects: SHMD Chess, Log Analyzer, MERN web app.">
+<meta property="og:url" content="https://ilyassahmoudi-portfolio.vercel.app/">
+<meta property="og:image" content="https://ilyassahmoudi-portfolio.vercel.app/photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0B1726;--panel:#10233A;--line:#1E3A5A;--ink:#E8EEF5;--muted:#A9B8C9;--accent:#5CC8DE;--accent2:#8FD3E4}
+:root{--bg:#0B1726;--bg2:#0E1E33;--panel:#10233A;--line:#1E3A5A;--ink:#E8EEF5;--muted:#A9B8C9;--dim:#7F93AB;--accent:#5CC8DE;--accent2:#8FD3E4;--glow:rgba(92,200,222,.12)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6}
-a{color:var(--accent2);text-decoration:none}a:hover{color:#fff}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-nav{position:sticky;top:0;z-index:10;background:rgba(11,23,38,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
-.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;color:#fff}
-.links{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}
-.links a{color:var(--muted)}.links a:hover{color:#fff}
-h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.15;margin:0}
-section{padding:72px 0;border-bottom:1px solid var(--line)}
-.eyebrow{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:10px}
-h2{font-size:32px;margin-bottom:28px}
-.hero{display:flex;align-items:center;gap:48px;flex-wrap:wrap;padding:88px 0}
-.hero img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid var(--accent);flex-shrink:0}
-.hero-text{flex:1 1 420px}
-.hero h1{font-size:52px;margin-bottom:12px}
-.hero p{color:var(--muted);font-size:18px;max-width:620px;margin:0 0 24px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;font-size:15px}
-.btn.primary{background:var(--accent);color:#06202A}.btn.primary:hover{background:#fff;color:#06202A}
-.btn.ghost{border:1px solid var(--line);color:var(--ink)}.btn.ghost:hover{border-color:var(--accent)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:12px}
-.card h3{font-size:20px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tag{font-size:12.5px;padding:4px 10px;border-radius:999px;background:#163250;color:var(--accent2)}
-.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
-.card li{margin-bottom:4px}
-.card .more{margin-top:auto;font-weight:600;font-size:15px}
-.stat{font-family:'Space Grotesk',sans-serif;font-size:15px;color:#fff;background:#163250;border-radius:10px;padding:10px 14px}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.skills h3{font-size:16px;color:var(--accent2);margin-bottom:8px}
-.skills p{margin:0;color:var(--muted);font-size:15px}
-.timeline{display:flex;flex-direction:column;gap:16px}
-.row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
-.row strong{color:#fff}.row span{color:var(--muted)}
-.status{font-size:12.5px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
-.contact{text-align:center}
-.contact p{color:var(--muted);max-width:560px;margin:0 auto 24px}
-.contact .btns{justify-content:center}
-footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-@media (max-width:640px){.hero{padding:56px 0;gap:28px}.hero h1{font-size:38px}.hero img{width:150px;height:150px}h2{font-size:26px}section{padding:52px 0}}
-.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}
-.lang button{background:none;border:0;color:var(--muted);font:600 12.5px Inter,sans-serif;padding:4px 10px;border-radius:999px;cursor:pointer}
+body{margin:0;background:var(--bg);color:var(--muted);font-family:Inter,system-ui,sans-serif;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+::selection{background:var(--accent);color:#06202A}
+.spot{pointer-events:none;position:fixed;inset:0;z-index:0;transition:background .2s}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:#06202A;padding:8px 14px;border-radius:8px;z-index:50}
+.skip:focus{left:8px}
+.page{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 32px;display:flex;gap:64px}
+/* left column */
+header.side{position:sticky;top:0;height:100vh;width:46%;padding:64px 0 36px;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);box-shadow:0 0 0 6px var(--glow)}
+.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(16,35,58,.6)}
+.lang button{background:none;border:0;color:var(--muted);font:600 12.5px Inter,sans-serif;padding:5px 11px;border-radius:999px;cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--accent);color:#06202A}
-.lang button:hover{color:#fff}.lang button[aria-pressed="true"]:hover{color:#06202A}
-.links{margin-left:auto}
-@media (max-width:640px){.links{order:3;width:100%;margin-left:0;gap:16px}.lang{order:2}}
+h1{font-family:'Space Grotesk',sans-serif;color:var(--ink);font-size:46px;line-height:1.08;margin:22px 0 8px;letter-spacing:-.5px}
+.role{font-family:'Space Grotesk',sans-serif;color:var(--ink);font-size:19px;font-weight:500;margin:0 0 10px}
+.term{font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--accent);min-height:22px;margin:0 0 14px}
+.term .caret{display:inline-block;width:8px;height:16px;background:var(--accent);vertical-align:-2px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.tagline{max-width:420px;margin:0 0 18px}
+.badge{align-self:flex-start;display:inline-flex;align-items:center;gap:9px;font-size:13.5px;color:var(--ink);border:1px solid var(--line);background:rgba(16,35,58,.6);border-radius:999px;padding:6px 14px}
+.dot{width:8px;height:8px;border-radius:50%;background:#3fd28b;position:relative}
+.dot:after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #3fd28b;animation:ping 1.8s ease-out infinite}
+@keyframes ping{from{transform:scale(.6);opacity:.9}to{transform:scale(1.8);opacity:0}}
+nav.toc{margin:0}
+.mid{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:26px 0 0;flex:1;min-height:0}
+nav.toc a{display:flex;align-items:center;gap:14px;padding:7px 0;font-size:12.5px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:var(--dim)}
+nav.toc a .ln{width:32px;height:1px;background:var(--dim);transition:width .25s,background .25s}
+nav.toc a:hover,nav.toc a.on{color:var(--ink)}
+nav.toc a:hover .ln,nav.toc a.on .ln{width:64px;background:var(--ink)}
+.globe-wrap{position:relative;width:min(300px,58%);aspect-ratio:1/1.08;flex:none}
+#globe{position:absolute;left:0;top:0;width:100%;height:92%;display:block}
+.globe-cap{position:absolute;left:-20px;right:-20px;bottom:0;text-align:center;white-space:nowrap;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--dim)}
+.globe-cap b{color:var(--accent);font-weight:500}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;margin-top:18px}
+.links a{color:var(--muted);border-bottom:1px solid transparent}
+.links a:hover{color:var(--accent);border-color:var(--accent)}
+/* right column */
+main{width:54%;padding:72px 0 64px}
+section{padding:0 0 96px;scroll-margin-top:40px}
+.sh{display:none}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--accent);margin:0 0 6px}
+h2{font-family:'Space Grotesk',sans-serif;color:var(--ink);font-size:28px;margin:0 0 22px;letter-spacing:-.3px}
+p{margin:0 0 16px}
+strong{color:var(--ink);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 0}
+.stat{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(16,35,58,.55)}
+.stat b{display:block;font-family:'Space Grotesk',sans-serif;font-size:26px;color:var(--ink);line-height:1.1}
+.stat span{font-size:13px;color:var(--dim)}
+/* project cards */
+.card{position:relative;display:block;border:1px solid transparent;border-radius:16px;padding:22px 22px 20px;margin:0 -22px 14px;transition:background .25s,border-color .25s,transform .25s}
+.card:hover{background:rgba(16,35,58,.7);border-color:var(--line);transform:translateY(-2px)}
+.card .meta{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--dim);margin:0 0 6px;text-transform:uppercase;letter-spacing:.8px}
+.card h3{font-family:'Space Grotesk',sans-serif;color:var(--ink);font-size:20px;margin:0 0 8px}
+.card h3 a:hover{color:var(--accent)}
+.card h3 .arr{display:inline-block;transition:transform .2s;color:var(--accent)}
+.card:hover h3 .arr{transform:translate(3px,-3px)}
+.desc{margin:6px 0 14px;font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.tag{font-size:12.5px;font-weight:500;padding:4px 11px;border-radius:999px;background:rgba(92,200,222,.1);color:var(--accent2)}
+.cl{display:flex;gap:18px;margin:12px 0 0;font-size:14px;font-weight:600}
+.cl a{color:var(--accent)}
+.cl a:hover{color:#fff}
+.hl{border-color:var(--line);background:rgba(16,35,58,.45)}
+.new{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#06202A;background:var(--accent);border-radius:6px;padding:2px 7px;margin-left:8px;vertical-align:3px}
+/* timeline */
+.tl{position:relative;margin:0;padding:0 0 0 26px;list-style:none}
+.tl:before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--line))}
+.tl li{position:relative;margin:0 0 22px}
+.tl li:before{content:"";position:absolute;left:-26px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.tl li.now:before{background:var(--accent);box-shadow:0 0 0 5px var(--glow)}
+.tl .y{font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--accent)}
+.tl .cat{display:inline-block;margin-left:10px;font:600 10.5px Inter,sans-serif;text-transform:uppercase;letter-spacing:.7px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:1px 8px;vertical-align:1px}
+.tl .t{color:var(--ink);font-weight:600;display:block}
+.tl .d{font-size:14.5px}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 24px}
+.skills h3{font-size:13px;letter-spacing:1.4px;text-transform:uppercase;color:var(--ink);margin:0 0 8px}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.svc{border:1px solid var(--line);border-radius:14px;padding:18px;background:rgba(16,35,58,.45)}
+.svc h3{font-family:'Space Grotesk',sans-serif;color:var(--ink);font-size:17px;margin:0 0 6px}
+.svc p{font-size:14.5px;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--accent);color:var(--accent);transition:background .2s,color .2s}
+.btn:hover{background:var(--glow)}
+.btn.primary{background:var(--accent);color:#06202A}.btn.primary:hover{background:#fff;border-color:#fff}
+footer{font-size:13px;color:var(--dim);padding:0 0 40px}
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+@media (max-width:980px){
+ .page{display:block;padding:0 22px}
+ header.side{position:relative;height:auto;width:100%;padding:44px 0 8px}
+ h1{font-size:38px}
+ nav.toc{display:none}
+ .mid{display:block;margin:18px 0 0}
+ .globe-wrap{width:100%;max-width:340px;margin:0 auto}
+ main{width:100%;padding:24px 0 40px}
+ .sh{display:block;position:sticky;top:0;z-index:5;margin:0 -22px 18px;padding:12px 22px;background:rgba(11,23,38,.85);backdrop-filter:blur(8px);font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--ink)}
+ section{padding-bottom:64px}
+ .card{margin:0 0 14px;border-color:var(--line);background:rgba(16,35,58,.45)}
+}
+@media (max-width:560px){.stats{grid-template-columns:1fr 1fr}.skills,.services{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+
+/* case studies */
+.cs{position:relative;border:1px solid var(--line);border-radius:18px;background:rgba(16,35,58,.45);margin:0 0 22px;overflow:hidden;transition:border-color .3s,transform .3s,box-shadow .3s}
+.cs:hover{border-color:rgba(92,200,222,.45);transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(92,200,222,.35)}
+.cs-vis{position:relative;height:200px;overflow:hidden;border-bottom:1px solid var(--line)}
+.cs-body{padding:22px 24px 22px}
+.cs-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 6px}
+.cs-kick{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--dim);text-transform:uppercase;letter-spacing:.8px}
+.badge{font:600 11.5px Inter,sans-serif;padding:3px 10px;border-radius:999px;border:1px solid}
+.badge.live{color:#4ade80;border-color:rgba(74,222,128,.35);background:rgba(74,222,128,.08)}
+.badge.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#4ade80;margin-right:6px;vertical-align:1px;box-shadow:0 0 0 3px rgba(74,222,128,.18)}
+.badge.oss{color:var(--accent2);border-color:rgba(92,200,222,.35);background:rgba(92,200,222,.08)}
+.cs h3{font-family:'Space Grotesk',sans-serif;color:var(--ink);font-size:22px;margin:0 0 6px}
+.cs h3 a:hover{color:var(--accent)}
+.cs h3 .arr{display:inline-block;transition:transform .2s;color:var(--accent)}
+.cs:hover h3 .arr{transform:translate(3px,-3px)}
+.cs-pitch{color:var(--ink);opacity:.9;margin:0 0 14px;font-size:15.5px}
+.cs-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
+.cs-facts div{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:rgba(11,23,38,.5)}
+.cs-facts dt{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--dim)}
+.cs-facts dd{margin:2px 0 0;color:var(--ink);font-size:14px;font-weight:500}
+.cs-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 22px}
+.cs-cols h4{margin:4px 0 6px;font:600 13px Inter,sans-serif;color:var(--accent);text-transform:uppercase;letter-spacing:.7px}
+.cs-cols ul{list-style:none;margin:0 0 10px;padding:0}
+.cs-cols li{position:relative;padding-left:18px;margin:0 0 6px;font-size:14.5px;line-height:1.55}
+.cs-cols li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:2px;background:var(--accent);opacity:.75;transform:rotate(45deg)}
+.cs-res{margin:6px 0 16px;padding:10px 14px;border-left:3px solid var(--accent);background:rgba(92,200,222,.07);border-radius:0 10px 10px 0;font-size:14.5px;color:var(--ink)}
+.cs-res b{font:600 11.5px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.8px;color:var(--accent);margin-right:8px}
+.cs-links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.lk{font-size:14px;font-weight:600;padding:8px 16px;border-radius:10px;border:1px solid var(--line);color:var(--ink);transition:background .2s,border-color .2s,color .2s}
+.lk:hover{border-color:var(--accent);color:var(--accent)}
+.lk.primary{background:var(--accent);border-color:var(--accent);color:#06202A}
+.lk.primary:hover{background:#7dd6e8;color:#06202A}
+/* visual: chess */
+.vis-chess{background:radial-gradient(120% 90% at 50% 0%,#2a1d4f 0%,#141233 55%,#0b1726 100%);perspective:700px;display:flex;align-items:center;justify-content:center}
+.board3d{transform:rotateX(38deg) rotateZ(-12deg);transform-style:preserve-3d;animation:bfloat 7s ease-in-out infinite}
+.bd{display:grid;grid-template-columns:repeat(8,24px);grid-template-rows:repeat(8,24px);border:6px solid #3b2a63;border-radius:6px;box-shadow:0 30px 40px -10px rgba(0,0,0,.6),0 0 0 1px rgba(212,175,55,.5)}
+.bd i{font-style:normal;display:flex;align-items:center;justify-content:center;font-size:19px;line-height:1;color:#1b1330;font-family:'Segoe UI Symbol','Noto Sans Symbols 2','DejaVu Sans','Arial Unicode MS',serif}
+.bd i.l{background:#d9cdf5}.bd i.d{background:#7a5bc0}
+.bd i.m{background:#e7c766}
+.bd i.w{color:#fff;text-shadow:0 0 1px #1b1330,0 1px 0 #1b1330,1px 0 0 #1b1330,-1px 0 0 #1b1330,0 -1px 0 #1b1330}
+@keyframes bfloat{0%,100%{transform:rotateX(38deg) rotateZ(-12deg) translateZ(0)}50%{transform:rotateX(34deg) rotateZ(-8deg) translateZ(12px)}}
+.chip{position:absolute;font:600 11.5px 'JetBrains Mono',monospace;padding:5px 10px;border-radius:8px;background:rgba(11,23,38,.8);border:1px solid rgba(212,175,55,.45);color:#f3d98a}
+.chip.c1{left:16px;top:16px}.chip.c2{right:16px;bottom:16px;border-color:rgba(92,200,222,.45);color:var(--accent2)}
+/* visual: terminal */
+.vis-term{background:linear-gradient(160deg,#08121f,#0d1d31);padding:16px 18px}
+.term,.api{height:100%;border:1px solid var(--line);border-radius:10px;background:#07101c;overflow:hidden;display:flex;flex-direction:column}
+.term .bar,.api .bar{display:flex;align-items:center;gap:6px;padding:7px 10px;border-bottom:1px solid var(--line);font:500 11px 'JetBrains Mono',monospace;color:var(--dim)}
+.term .bar i{width:9px;height:9px;border-radius:50%;background:#33475f}
+.term .bar i:nth-child(1){background:#ff5f57}.term .bar i:nth-child(2){background:#febc2e}.term .bar i:nth-child(3){background:#28c840}
+.term .bar span{margin-left:8px}
+.term pre{margin:0;padding:8px 12px;font:11.5px/1.5 'JetBrains Mono',monospace;color:#b9c7d6;white-space:pre;overflow:hidden}
+.term .ln{display:flex;gap:10px;justify-content:flex-start;opacity:0;animation:lnin .35s ease forwards}
+.term .ln b{margin-left:auto;color:var(--ink)}
+.term .ln b.red{color:#ff7b7b}
+.term .ln.sep{height:1px;background:var(--line);margin:4px 0}
+.term .k{color:var(--accent);min-width:74px;display:inline-block}.term .pr{color:#4ade80}.term .dm{color:var(--dim)}
+.term .cur{display:inline-block;width:7px;height:13px;background:var(--accent);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes lnin{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
+/* visual: api */
+.vis-api{background:linear-gradient(160deg,#0a1626,#0f2238);padding:16px 18px}
+.api .rows{padding:8px 10px;display:flex;flex-direction:column;gap:6px}
+.api .row{display:grid;grid-template-columns:58px 1fr auto;align-items:center;gap:10px;font:12px 'JetBrains Mono',monospace;opacity:0;animation:lnin .35s ease forwards}
+.api code{color:#c9d6e3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.api .mt{font-weight:700;font-size:10.5px;padding:2px 0;text-align:center;border-radius:5px}
+.api .mt.post{background:rgba(74,222,128,.14);color:#4ade80}.api .mt.get{background:rgba(92,200,222,.14);color:var(--accent)}
+.api .mt.put{background:rgba(254,188,46,.14);color:#febc2e}.api .mt.delete{background:rgba(255,123,123,.14);color:#ff7b7b}
+.api .st{font-weight:600}.api .st.ok{color:#4ade80}.api .st.ko{color:#ff7b7b}
+.api .st em{font-style:normal;font-weight:400;color:var(--dim)}
+@media (max-width:560px){.cs-facts{grid-template-columns:1fr}.api .st em{display:none}.bd{grid-template-columns:repeat(8,21px);grid-template-rows:repeat(8,21px)}.bd i{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.board3d,.term .cur{animation:none}.term .ln,.api .row{animation:none;opacity:1}}
+
+.sub{font:600 13px Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:var(--ink);margin:30px 0 12px}
+.quals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.qual{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(16,35,58,.45);transition:border-color .25s,transform .25s}
+.qual:hover{border-color:rgba(92,200,222,.45);transform:translateY(-2px)}
+.qual b{display:block;color:var(--accent);font-size:14.5px;margin:0 0 2px}
+.qual span{font-size:14px;line-height:1.5}
+.mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.mod{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(16,35,58,.35)}
+.mod h4{margin:0 0 8px;font:600 12.5px Inter,sans-serif;text-transform:uppercase;letter-spacing:.8px;color:var(--accent)}
+.mod .tag{font-size:12px}
 </style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="#top">Ilyas Sahmoudi</a><div class="links"><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#services">Services</a><a href="#contact">Contact</a></div><div class="lang" role="group" aria-label="Language / Langue"><button type="button" data-lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div></div></nav>
+<a class="skip" href="#content" data-i18n="skip">Aller au contenu</a>
+<div class="spot" id="spot"></div>
+<div class="page">
 
-<main id="top">
-<div class="wrap">
-<div class="hero">
-<img src="photo.jpg" alt="Portrait d'Ilyas Sahmoudi">
-<div class="hero-text">
-<div class="eyebrow">Cybersécurité · Intelligence artificielle · Web</div>
-<h1>Ilyas Sahmoudi</h1>
-<p>Étudiant en 3e année d'Ingénierie Logicielle à l'ESISA (Fès). Je construis des outils qui détectent les attaques et des applications web sécurisées. Objectif : un Master en cybersécurité et IA en France en 2027.</p>
-<div class="btns"><a class="btn primary" href="#projets">Voir mes projets</a><a class="btn ghost" href="#contact">Me contacter</a></div>
-</div>
-</div>
-</div>
+<header class="side">
+ <div class="top">
+  <img class="avatar" src="photo.jpg" alt="Portrait d'Ilyas Sahmoudi" data-i18n-alt="alt">
+  <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+ </div>
+ <h1>Ilyas Sahmoudi</h1>
+ <p class="role" data-i18n="role">Étudiant en ingénierie logicielle · Cybersécurité & IA</p>
+ <p class="term" aria-hidden="true"><span>$ </span><span id="typed"></span><span class="caret"></span></p>
+ <p class="tagline" data-i18n="tagline">Je construis des outils qui détectent les attaques et des applications web sécurisées.</p>
+ <span class="badge"><span class="dot"></span><span data-i18n="badge">Disponible pour un stage PFE</span></span>
+ <div class="links">
+  <a href="https://github.com/ilyas-sahmoudi" target="_blank" rel="noopener">GitHub ↗</a>
+  <a href="https://www.linkedin.com/in/ilyas-sahmoudi/" target="_blank" rel="noopener">LinkedIn ↗</a>
+  <a href="https://tryhackme.com/p/ilyassahmoudi" target="_blank" rel="noopener">TryHackMe ↗</a>
+  <a href="mailto:ilyassahmoudi.eng@gmail.com">Email ↗</a>
+ </div>
+ <div class="mid">
+ <nav class="toc" aria-label="Sections">
+  <a href="#about"><span class="ln"></span><span data-i18n="n_about">À propos</span></a>
+  <a href="#projects"><span class="ln"></span><span data-i18n="n_projects">Projets</span></a>
+  <a href="#journey"><span class="ln"></span><span data-i18n="n_journey">Parcours</span></a>
+  <a href="#skills"><span class="ln"></span><span data-i18n="n_skills">Outils</span></a>
+  <a href="#services"><span class="ln"></span><span data-i18n="n_services">Services</span></a>
+  <a href="#contact"><span class="ln"></span><span data-i18n="n_contact">Contact</span></a>
+ </nav>
+ <div class="globe-wrap">
+  <canvas id="globe" aria-label="Globe 3D animé : des attaques venues du monde entier convergent vers un serveur à Fès" role="img" data-i18n-aria="globe_aria"></canvas>
+  <div class="globe-cap"><b>16 357</b> <span data-i18n="globe_cap">tentatives · 91 pays → 1 serveur</span></div>
+ </div>
+ </div>
+</header>
 
-<section id="projets"><div class="wrap">
-<div class="eyebrow">Projets</div>
-<h2>Ce que j'ai construit</h2>
-<div class="grid">
-<article class="card">
-<h3>Log Analyzer : détection d'attaques SSH</h3>
-<div class="tags"><span class="tag">Python</span><span class="tag">Regex</span><span class="tag">API</span><span class="tag">Cybersécurité</span></div>
-<div class="stat">16 357 tentatives échouées analysées, venant de 91 pays</div>
-<ul>
-<li>Pipeline d'analyse des logs auth.log : ingestion, traitement, dashboard</li>
-<li>Détection du brute force et des utilisateurs invalides</li>
-<li>Géolocalisation des IP attaquantes, avec cache et mode hors ligne</li>
-</ul>
-<a class="more" href="https://github.com/ilyas-sahmoudi/log_analyser_code">Voir le code sur GitHub →</a>
-</article>
-<article class="card">
-<h3>Gestion des étudiants : application web MERN</h3>
-<div class="tags"><span class="tag">MongoDB</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">Node.js</span></div>
-<ul>
-<li>API REST complète (CRUD) avec Express et Mongoose</li>
-<li>Mots de passe hachés par bcrypt et validation des entrées</li>
-<li>Gestion des erreurs HTTP et tests de l'API avec Postman</li>
-<li>Secrets hors du dépôt (.env)</li>
-</ul>
-<a class="more" href="https://github.com/ilyas-sahmoudi/gestion_etudiants_mern">Voir le code sur GitHub →</a>
-</article>
-</div>
-</div></section>
+<main id="content">
 
-<section id="competences"><div class="wrap">
-<div class="eyebrow">Compétences</div>
-<h2>Mes outils</h2>
-<div class="skills">
-<div><h3>Langages</h3><p>Python, Java, C, C++, C#, JavaScript, SQL, R</p></div>
-<div><h3>Web</h3><p>HTML/CSS, React, Node.js, Express, MongoDB, API REST</p></div>
-<div><h3>Systèmes et réseaux</h3><p>Linux (Kali), Unix, terminal, modèle OSI / TCP-IP</p></div>
-<div><h3>Bases de données</h3><p>PostgreSQL, MariaDB, SQL Server, MongoDB</p></div>
-<div><h3>Outils</h3><p>Git/GitHub, Postman, Vercel, VS Code, Figma</p></div>
-<div><h3>Langues</h3><p>Arabe (maternelle), Français (B2), Anglais (B1)</p></div>
-</div>
-</div></section>
+<section id="about">
+ <h2 class="sh" data-i18n="n_about">À propos</h2>
+ <div class="rv">
+  <p class="eyebrow">~/about</p>
+  <p data-i18n="about1">Étudiant en 3e année d'<strong>Ingénierie Logicielle à l'ESISA</strong> (Fès), je me spécialise en <strong>cybersécurité défensive</strong> et en <strong>IA</strong>. J'aime comprendre comment on attaque un système, et surtout comment le protéger.</p>
+  <p data-i18n="about2">Je construis des projets concrets : un Log Analyzer qui a révélé <strong>16 357 attaques SSH</strong>, une application web sécurisée, et <strong>SHMD Chess</strong>, un jeu d'échecs en ligne avec mon propre moteur en C++. Objectif : un <strong>Master en cybersécurité et IA en France en 2027</strong>.</p>
+  <div class="stats">
+   <div class="stat"><b data-count="16357">0</b><span data-i18n="s1">attaques SSH analysées</span></div>
+   <div class="stat"><b data-count="91">0</b><span data-i18n="s2">pays d'origine</span></div>
+   <div class="stat"><b data-count="4">0</b><span data-i18n="s3">niveaux d'IA dans mon jeu d'échecs</span></div>
+  </div>
+ </div>
+  <h3 class="sub rv"><span data-i18n="q_title">Mes qualités</span></h3>
+  <div class="quals rv"><div class="qual"><b data-i18n="q1_t">Autonomie</b><span data-i18n="q1_d">J'ai construit SHMD Chess seul, du moteur C++ jusqu'au serveur en ligne.</span></div><div class="qual"><b data-i18n="q2_t">Persévérance</b><span data-i18n="q2_d">Mon jeu d'échecs est parti d'une première version écrite à la main en C++, améliorée pas à pas.</span></div><div class="qual"><b data-i18n="q3_t">Leadership</b><span data-i18n="q3_d">Membre du staff d'Enactus ESISA et de Futur Élite.</span></div><div class="qual"><b data-i18n="q4_t">Communication</b><span data-i18n="q4_d">Orientation des étudiants avec Futur Élite. Je parle arabe, français et anglais.</span></div><div class="qual"><b data-i18n="q5_t">Créativité</b><span data-i18n="q5_d">Un jeu complet avec boutique, missions, plateau 3D et musique, pensé de A à Z.</span></div></div>
+</section>
 
-<section id="parcours"><div class="wrap">
-<div class="eyebrow">Parcours</div>
-<h2>Formation et apprentissage</h2>
-<div class="timeline">
-<div class="row"><strong>Cycle Licence en Ingénierie Logicielle · ESISA, Fès</strong><span>2024 – 2027</span></div>
-<div class="row"><strong>Baccalauréat Sciences Physiques</strong><span>2024</span></div>
-<div class="row"><strong>TryHackMe : parcours Cyber Security 101</strong><span class="status">En cours</span></div>
-<div class="row"><strong>Cisco : Introduction to Cybersecurity</strong><span class="status">En cours</span></div>
-<div class="row"><strong>Membre d'Enactus ESISA et du club d'orientation Future Élite</strong><span>2026</span></div>
-</div>
-</div></section>
+<section id="projects">
+ <h2 class="sh" data-i18n="n_projects">Projets</h2>
+ <p class="eyebrow rv">~/projects</p>
 
-<section id="services"><div class="wrap">
-<div class="eyebrow">Services</div>
-<h2>Je crée votre site web</h2>
-<div class="grid">
-<article class="card"><h3>Site vitrine</h3><ul><li>Restaurants, salons, boutiques, cabinets</li><li>Adapté au téléphone</li><li>Mise en ligne et nom de domaine</li></ul></article>
-<article class="card"><h3>Application web</h3><ul><li>Réservations, gestion de clients, tableaux de bord</li><li>Connexion sécurisée et base de données</li><li>Stack MERN</li></ul></article>
-</div>
-<div class="btns" style="margin-top:28px"><a class="btn primary" href="https://calendly.com/ilyas-sahmoudi/appel-decouverte" target="_blank" rel="noopener">Réserver un appel de 15 min</a></div>
-</div></section>
+ <article class="cs rv">
+  <div class="cs-vis vis-chess" aria-hidden="true"><div class="board3d"><div class="bd"><i class="d">♜</i><i class="l"></i><i class="d">♝</i><i class="l">♛</i><i class="d">♚</i><i class="l">♝</i><i class="d">♞</i><i class="l">♜</i><i class="l">♟</i><i class="d">♟</i><i class="l">♟</i><i class="d">♟</i><i class="l"></i><i class="d">♟</i><i class="l">♟</i><i class="d">♟</i><i class="d"></i><i class="l"></i><i class="d">♞</i><i class="l"></i><i class="d"></i><i class="l"></i><i class="d"></i><i class="l"></i><i class="l"></i><i class="d"></i><i class="l"></i><i class="d"></i><i class="l">♟</i><i class="d"></i><i class="l"></i><i class="d"></i><i class="d"></i><i class="l"></i><i class="d m w">♗</i><i class="l"></i><i class="d w">♙</i><i class="l"></i><i class="d"></i><i class="l"></i><i class="l"></i><i class="d"></i><i class="l"></i><i class="d"></i><i class="l"></i><i class="d w">♘</i><i class="l"></i><i class="d"></i><i class="d w">♙</i><i class="l w">♙</i><i class="d w">♙</i><i class="l w">♙</i><i class="d"></i><i class="l w">♙</i><i class="d w">♙</i><i class="l w">♙</i><i class="l w">♖</i><i class="d w">♘</i><i class="l w">♗</i><i class="d w">♕</i><i class="l w">♔</i><i class="d m"></i><i class="l"></i><i class="d w">♖</i></div></div><span class="chip c1" data-i18n="chip_ai">IA · Expert</span><span class="chip c2">Elo 1600</span></div>
+  <div class="cs-body">
+   <div class="cs-top"><span class="cs-kick" data-i18n="p1_kick">Projet personnel · depuis juin 2026</span><span class="badge live" data-i18n="p1_status">En ligne</span></div>
+   <h3><a href="https://shmd-chess.pages.dev" target="_blank" rel="noopener">SHMD Chess <span class="arr">↗</span></a></h3>
+   <p class="cs-pitch" data-i18n="p1_pitch">Un jeu d'échecs en ligne, sur ordinateur et téléphone, construit autour de mon propre moteur en C++.</p>
+   <dl class="cs-facts">
+    <div><dt data-i18n="h_role">Rôle</dt><dd data-i18n="p1_f1">Seul développeur</dd></div>
+    <div><dt data-i18n="h_plat">Plateformes</dt><dd data-i18n="p1_f2">Web, téléphone, Windows</dd></div>
+   </dl>
+   <div class="cs-cols">
+    <div><h4 data-i18n="h_feat">Fonctionnalités</h4><ul data-i18n="p1_feat"><li>IA à 4 niveaux, de Facile à Expert</li><li>Parties en ligne entre amis, avec chat et revanche</li><li>Comptes (email ou Google) et classement Elo</li><li>Puzzles, missions quotidiennes et boutique</li><li>Plateau en 2D ou en 3D</li></ul></div>
+    <div><h4 data-i18n="h_tech">Côté technique</h4><ul data-i18n="p1_tech"><li>Moteur C++ (negamax, élagage alpha-bêta) compilé en WebAssembly, partagé avec l'appli Windows en Qt 6</li><li>Serveur Cloudflare Workers : une Durable Object par partie (WebSocket) et une base D1</li><li>Le serveur vérifie chaque coup et calcule l'Elo : personne ne peut tricher</li><li>Mots de passe hachés (PBKDF2) et session dans un cookie HttpOnly</li></ul></div>
+   </div>
+   <p class="cs-res"><b data-i18n="h_res">Résultat</b><span data-i18n="p1_res">Un jeu complet, en ligne, que tout le monde peut essayer.</span></p>
+   <div class="tags"><span class="tag">C++</span><span class="tag">WebAssembly</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Three.js</span><span class="tag">Cloudflare Workers</span><span class="tag">D1</span><span class="tag">Qt 6</span></div>
+   <div class="cs-links"><a class="lk primary" href="https://shmd-chess.pages.dev" target="_blank" rel="noopener"><span data-i18n="play">Jouer</span> ↗</a><a class="lk" href="https://github.com/ilyas-sahmoudi/SHMD-Chess" target="_blank" rel="noopener"><span data-i18n="code">Code source</span> ↗</a></div>
+  </div>
+ </article>
+ <article class="cs rv">
+  <div class="cs-vis vis-term" aria-hidden="true"><div class="term"><div class="bar"><i></i><i></i><i></i><span>auth.log — analyzer</span></div><pre><span class="ln" style="animation-delay:0.25s"><span class="pr">$</span> python main.py</span><span class="ln" style="animation-delay:0.50s"><span class="k">ingestion</span>data/auth.log <span class="dm">+ .gz</span></span><span class="ln" style="animation-delay:0.75s"><span class="k">process</span>failures · successes · invalid users</span><span class="ln" style="animation-delay:1.25s"><span class="k">serving</span>dashboard saved</span><span class="ln sep" style="animation-delay:1.50s"></span><span class="ln" style="animation-delay:1.75s"><span class="dm">failed attempts</span><b class="red">16 357</b></span><span class="ln" style="animation-delay:2.00s"><span class="dm">countries</span><b>91</b></span><span class="ln" style="animation-delay:2.25s"><span class="pr">$</span> <span class="cur"></span></span></pre></div></div>
+  <div class="cs-body">
+   <div class="cs-top"><span class="cs-kick" data-i18n="p2_kick">Cybersécurité · Python</span><span class="badge oss" data-i18n="p2_status">Open source</span></div>
+   <h3><a href="https://github.com/ilyas-sahmoudi/log_analyser_code" target="_blank" rel="noopener">Log Analyzer <span class="arr">↗</span></a></h3>
+   <p class="cs-pitch" data-i18n="p2_pitch">Un outil qui lit les logs SSH d'un serveur pour savoir qui essaie d'y entrer, et d'où.</p>
+   <dl class="cs-facts">
+    <div><dt data-i18n="h_lang">Langage</dt><dd data-i18n="p2_f1">Python, sans paquet externe</dd></div>
+    <div><dt data-i18n="h_data">Données</dt><dd data-i18n="p2_f2">Logs SSH (auth.log, .gz)</dd></div>
+   </dl>
+   <div class="cs-cols">
+    <div><h4 data-i18n="h_feat">Fonctionnalités</h4><ul data-i18n="p2_feat"><li>Lit les fichiers auth.log, même compressés (.gz)</li><li>Repère les connexions échouées, réussies et les « invalid user »</li><li>Trouve le pays de chaque adresse IP</li><li>Affiche un tableau de bord dans le terminal et l'enregistre</li></ul></div>
+    <div><h4 data-i18n="h_tech">Côté technique</h4><ul data-i18n="p2_tech"><li>Pipeline en 3 étapes : ingestion, traitement, affichage</li><li>Analyse des lignes avec des expressions régulières</li><li>Géolocalisation des IP avec urllib, sans bibliothèque externe</li><li>Journal des erreurs avec le module logging</li></ul></div>
+   </div>
+   <p class="cs-res"><b data-i18n="h_res">Résultat</b><span data-i18n="p2_res"><strong>16 357 tentatives échouées venant de 91 pays</strong> repérées dans les logs du cours, surtout des bots.</span></p>
+   <div class="tags"><span class="tag">Python</span><span class="tag">Regex</span><span class="tag">Linux</span><span class="tag">gzip</span><span class="tag">logging</span><span class="tag">urllib</span></div>
+   <div class="cs-links"><a class="lk primary" href="https://github.com/ilyas-sahmoudi/log_analyser_code" target="_blank" rel="noopener"><span data-i18n="code">Code source</span> ↗</a></div>
+  </div>
+ </article>
+ <article class="cs rv">
+  <div class="cs-vis vis-api" aria-hidden="true"><div class="api"><div class="bar"><span>REST API · localhost:5000</span></div><div class="rows"><span class="row" style="animation-delay:0.25s"><b class="mt post">POST</b><code>/api/auth/register</code><span class="st ok">201 <em>Created</em></span></span><span class="row" style="animation-delay:0.50s"><b class="mt post">POST</b><code>/api/auth/login</code><span class="st ko">401 <em>Wrong credentials</em></span></span><span class="row" style="animation-delay:0.75s"><b class="mt get">GET</b><code>/api/etudiants</code><span class="st ok">200 <em>OK</em></span></span><span class="row" style="animation-delay:1.00s"><b class="mt put">PUT</b><code>/api/etudiants/:id</code><span class="st ok">200 <em>OK</em></span></span><span class="row" style="animation-delay:1.25s"><b class="mt delete">DELETE</b><code>/api/etudiants/:id</code><span class="st ok">200 <em>OK</em></span></span></div></div></div>
+  <div class="cs-body">
+   <div class="cs-top"><span class="cs-kick" data-i18n="p3_kick">Application web · projet de cours</span><span class="badge oss" data-i18n="p3_status">Open source</span></div>
+   <h3><a href="https://github.com/ilyas-sahmoudi/gestion_etudiants_mern" target="_blank" rel="noopener"><span data-i18n="p3_title">Gestion des étudiants</span> <span class="arr">↗</span></a></h3>
+   <p class="cs-pitch" data-i18n="p3_pitch">Une application MERN pour gérer des étudiants, avec une API REST pensée pour être sûre dès le départ.</p>
+   <dl class="cs-facts">
+    <div><dt data-i18n="h_ctx">Contexte</dt><dd data-i18n="p3_f1">Cours CMS, ESISA (3e année)</dd></div>
+    <div><dt data-i18n="h_arch">Architecture</dt><dd data-i18n="p3_f2">API REST + React (Vite)</dd></div>
+   </dl>
+   <div class="cs-cols">
+    <div><h4 data-i18n="h_feat">Fonctionnalités</h4><ul data-i18n="p3_feat"><li>Ajouter, afficher, modifier et supprimer des étudiants</li><li>Inscription et connexion des utilisateurs</li><li>Validation des champs : email unique, mot de passe de 8 caractères minimum</li><li>API testée avec une collection Postman</li></ul></div>
+    <div><h4 data-i18n="h_tech">Côté technique</h4><ul data-i18n="p3_tech"><li>API Express + Mongoose, base MongoDB Atlas</li><li>Mots de passe hachés avec bcrypt (12 tours), jamais renvoyés par l'API</li><li>Même message d'erreur à la connexion, pour ne pas révéler les comptes</li><li>Codes HTTP précis (200, 201, 400, 401, 404, 409) et secrets dans un .env</li></ul></div>
+   </div>
+   <p class="cs-res"><b data-i18n="h_next">Prochaine étape</b><span data-i18n="p3_res">Ajouter JWT, une limite de tentatives de connexion et des en-têtes de sécurité (Helmet).</span></p>
+   <div class="tags"><span class="tag">MongoDB</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">bcrypt</span><span class="tag">Postman</span></div>
+   <div class="cs-links"><a class="lk primary" href="https://github.com/ilyas-sahmoudi/gestion_etudiants_mern" target="_blank" rel="noopener"><span data-i18n="code">Code source</span> ↗</a></div>
+  </div>
+ </article>
 
-<section id="contact" class="contact"><div class="wrap">
-<div class="eyebrow">Contact</div>
-<h2>Travaillons ensemble</h2>
-<p>Pour un stage, une alternance ou un projet de site web, écrivez-moi.</p>
-<div class="btns">
-<a class="btn primary" href="mailto:ilyassahmoudi.eng@gmail.com">ilyassahmoudi.eng@gmail.com</a>
-<a class="btn ghost" href="https://calendly.com/ilyas-sahmoudi/appel-decouverte" target="_blank" rel="noopener">Réserver un appel</a>
-<a class="btn ghost" href="https://www.linkedin.com/in/ilyas-sahmoudi">LinkedIn</a>
-<a class="btn ghost" href="https://github.com/ilyas-sahmoudi">GitHub</a>
-</div>
-</div></section>
+</section>
+
+<section id="journey">
+ <h2 class="sh" data-i18n="n_journey">Parcours</h2>
+ <p class="eyebrow rv">~/journey</p>
+ <ol class="tl rv">
+  <li><span class="y" data-i18n="jn1_y">2022</span><span class="cat" data-i18n="jn1_c">Prix</span><span class="t" data-i18n="jn1_t">1re place aux Olympiades de mathématiques</span><span class="d" data-i18n="jn1_d">Ville d'Aïn Cheggag, en tronc commun.</span></li>
+  <li><span class="y" data-i18n="jn2_y">2024</span><span class="cat" data-i18n="jn2_c">Études</span><span class="t" data-i18n="jn2_t">Bac international, option français · Sciences Physiques</span><span class="d" data-i18n="jn2_d">Lycée Abi Salem El Ayachi, Aïn Cheggag, en classe sélectionnée.</span></li>
+  <li><span class="y" data-i18n="jn3_y">2024 → 2027</span><span class="cat" data-i18n="jn3_c">Études</span><span class="t" data-i18n="jn3_t">Licence en Ingénierie Logicielle · ESISA, Fès</span><span class="d" data-i18n="jn3_d">Programmation, web et bases de données, systèmes, génie logiciel, électronique et maths.</span></li>
+  <li><span class="y" data-i18n="jn4_y">2025 · 2026</span><span class="cat" data-i18n="jn4_c">Sport</span><span class="t" data-i18n="jn4_t">Ballon d'Or de l'ESISA, en 2025 et en 2026</span><span class="d" data-i18n="jn4_d">Tournoi de futsal de l'ESISA gagné deux fois avec l'équipe Eagles : 13 buts et 7 passes décisives sur les deux éditions.</span></li>
+  <li><span class="y" data-i18n="jn5_y">2026</span><span class="cat" data-i18n="jn5_c">Projets</span><span class="t" data-i18n="jn5_t">SHMD Chess, Log Analyzer et une application MERN</span><span class="d" data-i18n="jn5_d">Des projets concrets, en ligne ou en open source sur GitHub.</span></li>
+  <li><span class="y" data-i18n="jn6_y">Depuis nov. 2026</span><span class="cat" data-i18n="jn6_c">Vie associative</span><span class="t" data-i18n="jn6_t">Membre du staff d'Enactus ESISA et de Futur Élite</span><span class="d" data-i18n="jn6_d">Projets d'entrepreneuriat social avec Enactus, orientation des étudiants avec Futur Élite.</span></li>
+  <li class="now"><span class="y" data-i18n="jn7_y">Maintenant</span><span class="cat" data-i18n="jn7_c">Cybersécurité</span><span class="t" data-i18n="jn7_t">Pratique en cybersécurité</span><span class="d" data-i18n="jn7_d">Parcours Cyber Security 101 sur TryHackMe.</span></li>
+  <li><span class="y" data-i18n="jn8_y">2027</span><span class="cat" data-i18n="jn8_c">Objectif</span><span class="t" data-i18n="jn8_t">Master en cybersécurité et IA en France</span></li>
+ </ol>
+  <h3 class="sub rv"><span data-i18n="mod_title">Modules étudiés à l'ESISA</span></h3>
+  <div class="mods rv"><div class="mod"><h4 data-i18n="mg1">Programmation</h4><div class="tags"><span class="tag" data-i18n="mg1_0">Algorithmique et langage C</span><span class="tag" data-i18n="mg1_ds">Structures de données</span><span class="tag" data-i18n="mg1_1">POO en C++ et Java</span><span class="tag" data-i18n="mg1_2">C# et .NET</span><span class="tag">Python</span></div></div><div class="mod"><h4 data-i18n="mg2">Web et bases de données</h4><div class="tags"><span class="tag" data-i18n="mg2_0">Développement web (HTML, CSS, JS, PHP)</span><span class="tag" data-i18n="mg2_1">CMS et MERN</span><span class="tag">SQL (SQL Server)</span><span class="tag">NoSQL (MongoDB)</span></div></div><div class="mod"><h4 data-i18n="mg3">Systèmes et sécurité</h4><div class="tags"><span class="tag" data-i18n="mg3_0">Systèmes d'exploitation et Linux</span><span class="tag" data-i18n="mg3_1">Architecture des ordinateurs</span><span class="tag" data-i18n="mg3_2">Sécurité informatique</span></div></div><div class="mod"><h4 data-i18n="mg4">Génie logiciel</h4><div class="tags"><span class="tag" data-i18n="mg4_0">UML et conception objet</span><span class="tag">Merise (PowerAMC)</span><span class="tag" data-i18n="mg4_2">Gestion de projet Agile</span><span class="tag" data-i18n="mg4_3">Tests et qualité logicielle</span></div></div><div class="mod"><h4 data-i18n="mg5">Électronique et embarqué</h4><div class="tags"><span class="tag" data-i18n="mg5_0">Électronique analogique</span><span class="tag" data-i18n="mg5_1">Logique combinatoire et séquentielle</span><span class="tag" data-i18n="mg5_2">Microprocesseurs et assembleur</span><span class="tag" data-i18n="mg5_3">Microcontrôleurs (PIC, Arduino)</span><span class="tag">Proteus (ISIS, ARES)</span><span class="tag" data-i18n="mg5_5">Traitement du signal</span></div></div><div class="mod"><h4 data-i18n="mg6">Mathématiques</h4><div class="tags"><span class="tag" data-i18n="mg6_0">Analyse et algèbre</span><span class="tag" data-i18n="mg6_1">Probabilités et statistiques</span><span class="tag" data-i18n="mg6_2">Recherche opérationnelle</span><span class="tag" data-i18n="mg6_3">Analyse numérique</span></div></div></div>
+</section>
+
+<section id="skills">
+ <h2 class="sh" data-i18n="n_skills">Outils</h2>
+ <p class="eyebrow rv">~/tools</p>
+ <div class="skills rv">
+  <div><h3 data-i18n="sk1">Langages</h3><div class="tags"><span class="tag">Python</span><span class="tag">C</span><span class="tag">C++</span><span class="tag">C#</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">SQL</span><span class="tag">PHP</span><span class="tag">R</span><span class="tag" data-i18n="t_asm">Assembleur</span></div></div>
+  <div><h3 data-i18n="sk2">Web</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag" data-i18n="t_api">API REST</span><span class="tag">WebAssembly</span><span class="tag">Three.js</span></div></div>
+  <div><h3 data-i18n="sk3">Cybersécurité et systèmes</h3><div class="tags"><span class="tag" data-i18n="t_logs">Analyse de logs</span><span class="tag">Kali Linux</span><span class="tag">Linux / WSL</span><span class="tag" data-i18n="t_net">Réseaux TCP/IP (OSI)</span></div></div>
+  <div><h3 data-i18n="sk6">Systèmes embarqués</h3><div class="tags"><span class="tag">Proteus</span><span class="tag">Arduino</span><span class="tag">PIC</span><span class="tag" data-i18n="t_sim">Simulation électronique</span></div></div>
+  <div><h3 data-i18n="sk7">Bases de données</h3><div class="tags"><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">MariaDB</span><span class="tag">MongoDB</span><span class="tag">XAMPP</span></div></div>
+  <div><h3 data-i18n="sk8">Logiciel et desktop</h3><div class="tags"><span class="tag">Qt 6</span><span class="tag">Qt Creator</span><span class="tag">.NET</span></div></div>
+  <div><h3 data-i18n="sk4">Outils</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Visual Studio</span><span class="tag">Eclipse</span><span class="tag">Dev-C++</span><span class="tag">Postman</span><span class="tag">Vercel</span><span class="tag">Cloudflare Workers</span><span class="tag">Figma</span></div></div>
+  <div><h3 data-i18n="sk9">Modélisation</h3><div class="tags"><span class="tag">UML</span><span class="tag">Merise</span><span class="tag">PowerAMC</span><span class="tag">Visio</span></div></div>
+  <div><h3 data-i18n="sk10">Bureautique</h3><div class="tags"><span class="tag">Word</span><span class="tag">Excel</span><span class="tag">PowerPoint</span><span class="tag">Access</span></div></div>
+  <div><h3 data-i18n="sk5">Langues</h3><div class="tags"><span class="tag" data-i18n="l1">Arabe (maternelle)</span><span class="tag" data-i18n="l2">Français (B2)</span><span class="tag" data-i18n="l3">Anglais (B1)</span></div></div>
+ </div>
+</section>
+
+<section id="services">
+ <h2 class="sh" data-i18n="n_services">Services</h2>
+ <p class="eyebrow rv">~/services</p>
+ <h2 class="rv" data-i18n="sv_title">Je crée votre site web</h2>
+ <div class="services rv">
+  <div class="svc"><h3 data-i18n="sv1_t">Site vitrine</h3><p data-i18n="sv1_d">Restaurants, salons, boutiques, cabinets. Adapté au téléphone, mis en ligne avec votre nom de domaine.</p></div>
+  <div class="svc"><h3 data-i18n="sv2_t">Application web</h3><p data-i18n="sv2_d">Réservations, gestion de clients, tableaux de bord. Connexion sécurisée et base de données.</p></div>
+ </div>
+ <div class="btns rv"><a class="btn" href="https://calendly.com/ilyas-sahmoudi/appel-decouverte" target="_blank" rel="noopener" data-i18n="call15">Réserver un appel de 15 min</a></div>
+</section>
+
+<section id="contact">
+ <h2 class="sh" data-i18n="n_contact">Contact</h2>
+ <div class="rv">
+  <p class="eyebrow">~/contact</p>
+  <h2 data-i18n="ct_title">Travaillons ensemble</h2>
+  <p data-i18n="ct_text">Pour un stage PFE, une alternance ou un projet de site web, écrivez-moi. Je réponds vite.</p>
+  <div class="btns"><a class="btn primary" href="mailto:ilyassahmoudi.eng@gmail.com">ilyassahmoudi.eng@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/ilyas-sahmoudi/" target="_blank" rel="noopener">LinkedIn</a></div>
+ </div>
+</section>
+
+<footer><span data-i18n="foot">Conçu et codé par Ilyas Sahmoudi · Fès, Maroc · 2026</span></footer>
 </main>
-<footer>© 2026 Ilyas Sahmoudi · Fès, Maroc</footer>
+</div>
+
 <script>
 (function(){
-var EN={"Projets": "Projects", "Compétences": "Skills", "Parcours": "Background", "Cybersécurité · Intelligence artificielle · Web": "Cybersecurity · Artificial intelligence · Web", "Étudiant en 3e année d'Ingénierie Logicielle à l'ESISA (Fès). Je construis des outils qui détectent les attaques et des applications web sécurisées. Objectif : un Master en cybersécurité et IA en France en 2027.": "3rd-year Software Engineering student at ESISA (Fès). I build tools that detect attacks and secure web apps. My goal: a Master's in cybersecurity and AI in France in 2027.", "Voir mes projets": "See my projects", "Me contacter": "Contact me", "Ce que j'ai construit": "What I've built", "Log Analyzer : détection d'attaques SSH": "Log Analyzer: SSH attack detection", "Cybersécurité": "Cybersecurity", "16 357 tentatives échouées analysées, venant de 91 pays": "16,357 failed attempts analyzed, from 91 countries", "Pipeline d'analyse des logs auth.log : ingestion, traitement, dashboard": "Analysis pipeline for auth.log files: ingestion, processing, dashboard", "Détection du brute force et des utilisateurs invalides": "Detection of brute force and invalid users", "Géolocalisation des IP attaquantes, avec cache et mode hors ligne": "Geolocation of attacking IPs, with a cache and an offline mode", "Voir le code sur GitHub →": "See the code on GitHub →", "Gestion des étudiants : application web MERN": "Student Management: MERN web app", "API REST complète (CRUD) avec Express et Mongoose": "Full REST API (CRUD) with Express and Mongoose", "Mots de passe hachés par bcrypt et validation des entrées": "Passwords hashed with bcrypt and input validation", "Gestion des erreurs HTTP et tests de l'API avec Postman": "HTTP error handling and API tests with Postman", "Secrets hors du dépôt (.env)": "Secrets kept out of the repo (.env)", "Mes outils": "My tools", "Langages": "Languages", "HTML/CSS, React, Node.js, Express, MongoDB, API REST": "HTML/CSS, React, Node.js, Express, MongoDB, REST API", "Systèmes et réseaux": "Systems and networks", "Linux (Kali), Unix, terminal, modèle OSI / TCP-IP": "Linux (Kali), Unix, terminal, OSI / TCP-IP model", "Bases de données": "Databases", "Outils": "Tools", "Langues": "Languages", "Arabe (maternelle), Français (B2), Anglais (B1)": "Arabic (native), French (B2), English (B1)", "Formation et apprentissage": "Education and learning", "Cycle Licence en Ingénierie Logicielle · ESISA, Fès": "Bachelor's degree in Software Engineering · ESISA, Fès", "Baccalauréat Sciences Physiques": "High school diploma in Physical Sciences", "TryHackMe : parcours Cyber Security 101": "TryHackMe: Cyber Security 101 path", "En cours": "In progress", "Cisco : Introduction to Cybersecurity": "Cisco: Introduction to Cybersecurity", "Membre d'Enactus ESISA et du club d'orientation Future Élite": "Member of Enactus ESISA and of the Future Élite orientation club", "Je crée votre site web": "I build your website", "Site vitrine": "Business website", "Restaurants, salons, boutiques, cabinets": "Restaurants, salons, shops, offices", "Adapté au téléphone": "Works well on phones", "Mise en ligne et nom de domaine": "Hosting and domain name", "Application web": "Web app", "Réservations, gestion de clients, tableaux de bord": "Bookings, customer management, dashboards", "Connexion sécurisée et base de données": "Secure login and database", "Réserver un appel de 15 min": "Book a 15-min call", "Travaillons ensemble": "Let's work together", "Pour un stage, une alternance ou un projet de site web, écrivez-moi.": "For an internship, a work-study program or a website project, write to me.", "Réserver un appel": "Book a call", "© 2026 Ilyas Sahmoudi · Fès, Maroc": "© 2026 Ilyas Sahmoudi · Fès, Morocco"}, M={"title_fr": "Ilyas Sahmoudi · Cybersécurité & IA", "title_en": "Ilyas Sahmoudi · Cybersecurity & AI", "desc_en": "Portfolio of Ilyas Sahmoudi, software engineering student focused on cybersecurity and AI. Projects, skills and website creation.", "alt_en": "Portrait of Ilyas Sahmoudi"};
-var nodes=[], w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null), n;
-while((n=w.nextNode())){var t=n.nodeValue.trim(); if(EN[t]) nodes.push([n,n.nodeValue,n.nodeValue.replace(t,EN[t])]);}
-var meta=document.querySelector('meta[name=description]'), img=document.querySelector('.hero img');
-var fr={desc:meta?meta.content:'',alt:img?img.alt:''};
-function set(l){
-  nodes.forEach(function(x){x[0].nodeValue=(l==='en')?x[2]:x[1];});
-  document.documentElement.lang=l;
-  document.title=(l==='en')?M.title_en:M.title_fr;
-  if(meta)meta.content=(l==='en')?M.desc_en:fr.desc;
-  if(img)img.alt=(l==='en')?M.alt_en:fr.alt;
-  document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false');});
-  try{localStorage.setItem('lang',l);}catch(e){}
+var T={en:{
+mg1_ds:"Data structures",q_title:"My strengths",q1_t:"Autonomy",q1_d:"I built SHMD Chess on my own, from the C++ engine to the online server.",q2_t:"Perseverance",q2_d:"My chess game started as a first version written by hand in C++, then improved step by step.",q3_t:"Leadership",q3_d:"Staff member of Enactus ESISA and Futur Élite.",q4_t:"Communication",q4_d:"Student guidance with Futur Élite. I speak Arabic, French and English.",q5_t:"Creativity",q5_d:"A complete game with a shop, missions, a 3D board and music, designed from A to Z.",mod_title:"Courses taken at ESISA",mg1_0:"Algorithms and C",mg1_1:"OOP in C++ and Java",mg1_2:"C# and .NET",mg1:"Programming",mg2_0:"Web development (HTML, CSS, JS, PHP)",mg2_1:"CMS and MERN",mg2:"Web and databases",mg3_0:"Operating systems and Linux",mg3_1:"Computer architecture",mg3_2:"Computer security",mg3:"Systems and security",mg4_0:"UML and object design",mg4_2:"Agile project management",mg4_3:"Software testing and quality",mg4:"Software engineering",mg5_0:"Analog electronics",mg5_1:"Combinational and sequential logic",mg5_2:"Microprocessors and assembly",mg5_3:"Microcontrollers (PIC, Arduino)",mg5_5:"Signal processing",mg5:"Electronics and embedded",mg6_0:"Calculus and algebra",mg6_1:"Probability and statistics",mg6_2:"Operations research",mg6_3:"Numerical analysis",mg6:"Mathematics",t_asm:"Assembly",
+jn1_y:"2022",jn1_c:"Award",jn1_t:"1st place in the Mathematics Olympiad",jn1_d:"City of Aïn Cheggag, in my first year of high school.",jn2_y:"2024",jn2_c:"Education",jn2_t:"International Baccalaureate, French option · Physical Sciences",jn2_d:"Abi Salem El Ayachi High School, Aïn Cheggag, in a selective class.",jn3_y:"2024 → 2027",jn3_c:"Education",jn3_t:"Bachelor's in Software Engineering · ESISA, Fès",jn3_d:"Programming, web and databases, systems, software engineering, electronics and maths.",jn4_y:"2025 · 2026",jn4_c:"Sport",jn4_t:"ESISA Ballon d'Or, in 2025 and 2026",jn4_d:"Won the ESISA futsal tournament twice with the Eagles team: 13 goals and 7 assists over the two editions.",jn5_y:"2026",jn5_c:"Projects",jn5_t:"SHMD Chess, Log Analyzer and a MERN app",jn5_d:"Real projects, live or open source on GitHub.",jn6_y:"Since Nov. 2026",jn6_c:"Student life",jn6_t:"Staff member of Enactus ESISA and Futur Élite",jn6_d:"Social entrepreneurship projects with Enactus, student guidance with Futur Élite.",jn7_y:"Now",jn7_c:"Cybersecurity",jn7_t:"Hands-on cybersecurity practice",jn7_d:"Cyber Security 101 path on TryHackMe.",jn8_y:"2027",jn8_c:"Goal",jn8_t:"Master's in cybersecurity and AI in France",
+chip_ai:"AI · Expert",p1_kick:"Personal project · since June 2026",p1_status:"Live",p1_pitch:"An online chess game for computer and phone, built around my own C++ engine.",p1_f1:"Solo developer",p1_f2:"Web, phone, Windows",p1_feat:"<li>AI with 4 levels, from Easy to Expert</li><li>Online games with friends, with chat and rematch</li><li>Accounts (email or Google) and Elo ranking</li><li>Puzzles, daily missions and a shop</li><li>2D or 3D board</li>",p1_tech:"<li>C++ engine (negamax, alpha-beta pruning) compiled to WebAssembly, shared with the Qt 6 Windows app</li><li>Cloudflare Workers server: one Durable Object per game (WebSocket) and a D1 database</li><li>The server checks every move and computes the Elo, so nobody can cheat</li><li>Hashed passwords (PBKDF2) and the session in an HttpOnly cookie</li>",p1_res:"A complete game, online, that anyone can try.",p2_kick:"Cybersecurity · Python",p2_status:"Open source",p2_pitch:"A tool that reads a server's SSH logs to find out who is trying to get in, and from where.",p2_f1:"Python, no external package",p2_f2:"SSH logs (auth.log, .gz)",p2_feat:"<li>Reads auth.log files, even compressed ones (.gz)</li><li>Spots failed and successful logins and invalid users</li><li>Finds the country of each IP address</li><li>Shows a dashboard in the terminal and saves it</li>",p2_tech:"<li>3-step pipeline: ingestion, processing, serving</li><li>Parses log lines with regular expressions</li><li>IP geolocation with urllib, no external library</li><li>Error logging with the logging module</li>",p2_res:"<strong>16,357 failed attempts from 91 countries</strong> found in the course logs, mostly bots.",p3_kick:"Web app · course project",p3_status:"Open source",p3_pitch:"A MERN app to manage students, with a REST API designed to be secure from the start.",p3_f1:"CMS course, ESISA (3rd year)",p3_f2:"REST API + React (Vite)",p3_feat:"<li>Add, view, edit and delete students</li><li>User sign up and login</li><li>Input validation: unique email, password of at least 8 characters</li><li>API tested with a Postman collection</li>",p3_tech:"<li>Express + Mongoose API, MongoDB Atlas database</li><li>Passwords hashed with bcrypt (12 rounds), never sent back by the API</li><li>Same error message at login, so it doesn't reveal which accounts exist</li><li>Precise HTTP codes (200, 201, 400, 401, 404, 409) and secrets in a .env file</li>",p3_res:"Add JWT, a limit on login attempts and security headers (Helmet).",h_role:"Role",h_plat:"Platforms",h_lang:"Language",h_data:"Data",h_ctx:"Context",h_arch:"Architecture",h_feat:"Features",h_tech:"Under the hood",h_res:"Result",h_next:"Next step",play:"Play",code:"Source code",
+skip:"Skip to content",alt:"Portrait of Ilyas Sahmoudi",role:"Software Engineering Student · Cybersecurity & AI",
+tagline:"I build tools that detect attacks and secure web apps.",badge:"Open to a PFE internship",
+n_about:"About",n_projects:"Projects",n_journey:"Journey",n_skills:"Tools",n_services:"Services",n_contact:"Contact",
+globe_aria:"Animated 3D globe: attacks from all over the world converge on one server in Fès",globe_cap:"attempts · 91 countries → 1 server",
+about1:"A 3rd-year <strong>Software Engineering student at ESISA</strong> (Fès), I'm specializing in <strong>defensive security</strong> and <strong>AI</strong>. I like understanding how systems get attacked, and above all how to protect them.",
+about2:"I build real projects: a Log Analyzer that revealed <strong>16,357 SSH attacks</strong>, a secure web app, and <strong>SHMD Chess</strong>, an online chess game with my own C++ engine. Goal: a <strong>Master's in cybersecurity and AI in France in 2027</strong>.",
+s1:"SSH attacks analyzed",s2:"countries of origin",s3:"AI levels in my chess game",
+
+
+p3_title:"Student Management",sk1:"Languages",t_api:"REST API",sk2:"Web",sk3:"Cybersecurity and systems",sk6:"Embedded systems",t_sim:"Electronics simulation",sk7:"Databases",sk8:"Software and desktop",sk9:"Modeling",sk10:"Office tools",t_logs:"Log analysis",t_net:"TCP/IP networks (OSI)",sk4:"Tools",sk5:"Languages",
+l1:"Arabic (native)",l2:"French (B2)",l3:"English (B1)",
+sv_title:"I build your website",sv1_t:"Business website",sv1_d:"Restaurants, salons, shops, offices. Works well on phones, online with your own domain name.",
+sv2_t:"Web app",sv2_d:"Bookings, customer management, dashboards. Secure login and database.",call15:"Book a 15-min call",
+ct_title:"Let's work together",ct_text:"For a PFE internship, a work-study program or a website project, write to me. I reply quickly.",
+foot:"Designed and coded by Ilyas Sahmoudi · Fès, Morocco · 2026"
+}};
+var META={fr:{title:document.title,desc:document.querySelector('meta[name=description]').content},
+ en:{title:"Ilyas Sahmoudi · Cybersecurity & AI",desc:"Portfolio of Ilyas Sahmoudi, software engineering student focused on cybersecurity and AI. Projects, journey and website creation."}};
+var ROLES={fr:["whoami → analyse de logs & SOC","whoami → applications web sécurisées","whoami → IA pour détecter les attaques","whoami → moteur d'échecs en C++"],
+ en:["whoami → log analysis & SOC","whoami → secure web apps","whoami → AI to detect attacks","whoami → chess engine in C++"]};
+var FR={};
+document.querySelectorAll('[data-i18n]').forEach(function(e){FR[e.dataset.i18n]=e.innerHTML;});
+document.querySelectorAll('[data-i18n-alt]').forEach(function(e){FR[e.dataset.i18nAlt]=e.alt;});
+document.querySelectorAll('[data-i18n-aria]').forEach(function(e){FR[e.dataset.i18nAria]=e.getAttribute('aria-label');});
+T.fr=FR;
+var cur='fr';
+function setLang(l){
+ cur=l;var d=T[l];
+ document.querySelectorAll('[data-i18n]').forEach(function(e){var v=d[e.dataset.i18n];if(v!=null)e.innerHTML=v;});
+ document.querySelectorAll('[data-i18n-alt]').forEach(function(e){var v=d[e.dataset.i18nAlt];if(v!=null)e.alt=v;});
+ document.querySelectorAll('[data-i18n-aria]').forEach(function(e){var v=d[e.dataset.i18nAria];if(v!=null)e.setAttribute('aria-label',v);});
+ document.documentElement.lang=l;document.title=META[l].title;document.querySelector('meta[name=description]').content=META[l].desc;
+ document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false');});
+ try{localStorage.setItem('lang',l);}catch(e){}
+ countAll(true);
 }
-document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.lang);});});
-var q=(new URLSearchParams(location.search)).get('lang'), s=null;
-try{s=localStorage.getItem('lang');}catch(e){}
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang);});});
+
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* typing */
+var typed=document.getElementById('typed'),ri=0,ci=0,del=false;
+function tick(){
+ var arr=ROLES[cur],s=arr[ri%arr.length];
+ if(reduce){typed.textContent=s;return setTimeout(function(){ri++;tick();},3000);}
+ if(!del){ci++;typed.textContent=s.slice(0,ci);if(ci>=s.length){del=true;return setTimeout(tick,1800);}}
+ else{ci--;typed.textContent=s.slice(0,ci);if(ci<=8){del=false;ri++;}}
+ setTimeout(tick,del?28:55);
+}
+tick();
+
+/* count up */
+function fmt(n){return cur==='en'?n.toLocaleString('en-US'):n.toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ');}
+function countUp(el,instant){
+ var to=+el.dataset.count;
+ if(instant||reduce){el.textContent=fmt(to);return;}
+ var t0=null;function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(to*e));if(p<1)requestAnimationFrame(f);}
+ requestAnimationFrame(f);
+}
+function countAll(instant){document.querySelectorAll('[data-count]').forEach(function(el){if(el.dataset.done)countUp(el,instant);});
+ var cap=document.querySelector('.globe-cap b');if(cap)cap.textContent=fmt(16357);}
+
+/* reveal + counters */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');
+ e.target.querySelectorAll('[data-count]').forEach(function(c){if(!c.dataset.done){c.dataset.done=1;countUp(c);}});io.unobserve(e.target);}});},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e);});
+
+/* active nav */
+var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id);});}});},{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main section').forEach(function(s){so.observe(s);});
+
+/* cursor spotlight */
+var spot=document.getElementById('spot');
+if(!reduce&&window.matchMedia('(pointer:fine)').matches){
+ window.addEventListener('pointermove',function(e){spot.style.background='radial-gradient(600px at '+e.clientX+'px '+e.clientY+'px, rgba(92,200,222,.09), transparent 80%)';});
+}
+
+/* language on load */
+var q=(new URLSearchParams(location.search)).get('lang'),s=null;try{s=localStorage.getItem('lang');}catch(e){}
 var l=(q==='en'||q==='fr')?q:(s==='en'||s==='fr')?s:((navigator.language||'fr').toLowerCase().indexOf('fr')===0?'fr':'en');
-if(l==='en')set('en');
+if(l==='en')setLang('en');
 })();
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+const canvas=document.getElementById('globe');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try{renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});}catch(e){canvas.parentElement.style.display='none';}
+if(renderer){
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(40,1,.1,100);camera.position.set(0,0,3.6);
+const world=new THREE.Group();scene.add(world);
+const CY=0x5cc8de;
+const D=Math.PI/180;
+function ll(lat,lon,r=1){const p=(90-lat)*D,t=(lon+180)*D;return new THREE.Vector3(-r*Math.sin(p)*Math.cos(t),r*Math.cos(p),r*Math.sin(p)*Math.sin(t));}
+// core
+world.add(new THREE.Mesh(new THREE.SphereGeometry(.985,48,48),new THREE.MeshBasicMaterial({color:0x0b1726})));
+// dotted shell (fibonacci sphere)
+const N=2200,pos=new Float32Array(N*3),g=Math.PI*(3-Math.sqrt(5));
+for(let i=0;i<N;i++){const y=1-(i/(N-1))*2,r=Math.sqrt(1-y*y),th=g*i;pos.set([Math.cos(th)*r,y,Math.sin(th)*r],i*3);}
+const dg=new THREE.BufferGeometry();dg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+world.add(new THREE.Points(dg,new THREE.PointsMaterial({color:CY,size:.013,transparent:true,opacity:.5})));
+// latitude rings
+for(const lat of [-60,-30,0,30,60]){const pts=[];for(let k=0;k<=96;k++)pts.push(ll(lat,k*3.75,1.002));
+ world.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),new THREE.LineBasicMaterial({color:0x1e3a5a,transparent:true,opacity:.7})));}
+// target: Fès
+const fes=ll(34.03,-5.0,1.005);
+const ring=new THREE.Mesh(new THREE.RingGeometry(.03,.045,32),new THREE.MeshBasicMaterial({color:0x3fd28b,side:THREE.DoubleSide,transparent:true}));
+ring.position.copy(fes);ring.lookAt(fes.clone().multiplyScalar(2));world.add(ring);
+const core=new THREE.Mesh(new THREE.SphereGeometry(.022,16,16),new THREE.MeshBasicMaterial({color:0x3fd28b}));core.position.copy(fes);world.add(core);
+// attack sources (illustration)
+const SRC=[[39.9,116.4],[55.75,37.6],[40.7,-74],[-23.5,-46.6],[28.6,77.2],[21,105.8],[52.5,13.4],[52.4,4.9],[37.5,127],[-6.2,106.8],[35.7,51.4],[1.35,103.8],[31.2,121.5],[34,-118.2],[48.85,2.35],[41,28.97],[50.45,30.5],[19.4,-99.1],[-33.9,151.2],[6.5,3.4],[59.3,18.1],[35.7,139.7],[-34.6,-58.4],[25.2,55.3]];
+const arcs=[];
+for(const [la,lo] of SRC){
+ const a=ll(la,lo,1.003),b=fes.clone(),dist=a.distanceTo(b);
+ const mid=a.clone().add(b).multiplyScalar(.5).normalize().multiplyScalar(1+dist*.35);
+ const curve=new THREE.QuadraticBezierCurve3(a,mid,b);
+ const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(curve.getPoints(60)),new THREE.LineBasicMaterial({color:CY,transparent:true,opacity:.22}));
+ world.add(line);
+ const p=new THREE.Mesh(new THREE.SphereGeometry(.013,8,8),new THREE.MeshBasicMaterial({color:0xff6b6b,transparent:true}));
+ world.add(p);
+ const s=new THREE.Mesh(new THREE.SphereGeometry(.012,8,8),new THREE.MeshBasicMaterial({color:0xff6b6b}));s.position.copy(a);world.add(s);
+ arcs.push({curve,p,t:Math.random(),v:.0025+Math.random()*.004});
+}
+const baseY=-85*D;world.rotation.set(.5,baseY,0);
+function size(){const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;
+ camera.position.z=w/h<1?4.0:3.45;camera.updateProjectionMatrix();}
+new ResizeObserver(size).observe(canvas);size();
+let visible=true,mx=0,my=0;
+new IntersectionObserver(e=>{visible=e[0].isIntersecting;},{threshold:0}).observe(canvas);
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;});
+const clock=new THREE.Clock();
+function frame(){
+ const t=clock.getElapsedTime();
+ world.rotation.y=baseY+Math.sin(t*.18)*.55+mx*.25;world.rotation.x=.5+my*.15;
+ for(const a of arcs){a.t+=a.v;if(a.t>1)a.t=0;a.p.position.copy(a.curve.getPoint(a.t));a.p.material.opacity=a.t<.08?a.t/.08:1;}
+ const k=1+((t*1.4)%1)*1.6;ring.scale.set(k,k,k);ring.material.opacity=1-((t*1.4)%1);
+ renderer.render(scene,camera);
+}
+if(reduce){for(const a of arcs){a.p.position.copy(a.curve.getPoint(.6));}renderer.render(scene,camera);}
+else{(function loop(){requestAnimationFrame(loop);if(visible&&!document.hidden)frame();})();}
+}
 </script>
 </body>
 </html>
