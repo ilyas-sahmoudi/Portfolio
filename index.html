@@ -169,18 +169,18 @@ footer{font-size:13px;color:var(--dim);padding:0 0 40px}
 .chip.c1{left:16px;top:16px}.chip.c2{right:16px;bottom:16px;border-color:rgba(92,200,222,.45);color:var(--accent2)}
 /* visual: terminal */
 .vis-term{background:linear-gradient(160deg,#08121f,#0d1d31);padding:16px 18px}
-.term,.api{height:100%;border:1px solid var(--line);border-radius:10px;background:#07101c;overflow:hidden;display:flex;flex-direction:column}
-.term .bar,.api .bar{display:flex;align-items:center;gap:6px;padding:7px 10px;border-bottom:1px solid var(--line);font:500 11px 'JetBrains Mono',monospace;color:var(--dim)}
-.term .bar i{width:9px;height:9px;border-radius:50%;background:#33475f}
-.term .bar i:nth-child(1){background:#ff5f57}.term .bar i:nth-child(2){background:#febc2e}.term .bar i:nth-child(3){background:#28c840}
-.term .bar span{margin-left:8px}
-.term pre{margin:0;padding:8px 12px;font:11.5px/1.5 'JetBrains Mono',monospace;color:#b9c7d6;white-space:pre;overflow:hidden}
-.term .ln{display:flex;gap:10px;justify-content:flex-start;opacity:0;animation:lnin .35s ease forwards}
-.term .ln b{margin-left:auto;color:var(--ink)}
-.term .ln b.red{color:#ff7b7b}
-.term .ln.sep{height:1px;background:var(--line);margin:4px 0}
-.term .k{color:var(--accent);min-width:74px;display:inline-block}.term .pr{color:#4ade80}.term .dm{color:var(--dim)}
-.term .cur{display:inline-block;width:7px;height:13px;background:var(--accent);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+.tmock,.api{height:100%;border:1px solid var(--line);border-radius:10px;background:#07101c;overflow:hidden;display:flex;flex-direction:column}
+.tmock .bar,.api .bar{display:flex;align-items:center;gap:6px;padding:7px 10px;border-bottom:1px solid var(--line);font:500 11px 'JetBrains Mono',monospace;color:var(--dim)}
+.tmock .bar i{width:9px;height:9px;border-radius:50%;background:#33475f}
+.tmock .bar i:nth-child(1){background:#ff5f57}.tmock .bar i:nth-child(2){background:#febc2e}.tmock .bar i:nth-child(3){background:#28c840}
+.tmock .bar span{margin-left:8px}
+.tmock pre{margin:0;padding:8px 12px;font:11.5px/1.5 'JetBrains Mono',monospace;color:#b9c7d6;white-space:pre;overflow:hidden}
+.tmock .ln{display:flex;gap:10px;justify-content:flex-start;opacity:0;animation:lnin .35s ease forwards}
+.tmock .ln b{margin-left:auto;color:var(--ink)}
+.tmock .ln b.red{color:#ff7b7b}
+.tmock .ln.sep{height:1px;background:var(--line);margin:4px 0}
+.tmock .k{color:var(--accent);min-width:74px;display:inline-block}.tmock .pr{color:#4ade80}.tmock .dm{color:var(--dim)}
+.tmock .cur{display:inline-block;width:7px;height:13px;background:var(--accent);vertical-align:-2px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 @keyframes lnin{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
 /* visual: api */
@@ -194,7 +194,7 @@ footer{font-size:13px;color:var(--dim);padding:0 0 40px}
 .api .st{font-weight:600}.api .st.ok{color:#4ade80}.api .st.ko{color:#ff7b7b}
 .api .st em{font-style:normal;font-weight:400;color:var(--dim)}
 @media (max-width:560px){.cs-facts{grid-template-columns:1fr}.api .st em{display:none}.bd{grid-template-columns:repeat(8,21px);grid-template-rows:repeat(8,21px)}.bd i{font-size:16px}}
-@media (prefers-reduced-motion:reduce){.board3d,.term .cur{animation:none}.term .ln,.api .row{animation:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.board3d,.tmock .cur{animation:none}.tmock .ln,.api .row{animation:none;opacity:1}}
 
 .sub{font:600 13px Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:var(--ink);margin:30px 0 12px}
 .quals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
@@ -288,7 +288,7 @@ footer{font-size:13px;color:var(--dim);padding:0 0 40px}
   </div>
  </article>
  <article class="cs rv">
-  <div class="cs-vis vis-term" aria-hidden="true"><div class="term"><div class="bar"><i></i><i></i><i></i><span>auth.log — analyzer</span></div><pre><span class="ln" style="animation-delay:0.25s"><span class="pr">$</span> python main.py</span><span class="ln" style="animation-delay:0.50s"><span class="k">ingestion</span>data/auth.log <span class="dm">+ .gz</span></span><span class="ln" style="animation-delay:0.75s"><span class="k">process</span>failures · successes · invalid users</span><span class="ln" style="animation-delay:1.25s"><span class="k">serving</span>dashboard saved</span><span class="ln sep" style="animation-delay:1.50s"></span><span class="ln" style="animation-delay:1.75s"><span class="dm">failed attempts</span><b class="red">16 357</b></span><span class="ln" style="animation-delay:2.00s"><span class="dm">countries</span><b>91</b></span><span class="ln" style="animation-delay:2.25s"><span class="pr">$</span> <span class="cur"></span></span></pre></div></div>
+  <div class="cs-vis vis-term" aria-hidden="true"><div class="tmock"><div class="bar"><i></i><i></i><i></i><span>auth.log — analyzer</span></div><pre><span class="ln" style="animation-delay:0.25s"><span class="pr">$</span> python main.py</span><span class="ln" style="animation-delay:0.50s"><span class="k">ingestion</span>data/auth.log <span class="dm">+ .gz</span></span><span class="ln" style="animation-delay:0.75s"><span class="k">process</span>failures · successes · invalid users</span><span class="ln" style="animation-delay:1.25s"><span class="k">serving</span>dashboard saved</span><span class="ln sep" style="animation-delay:1.50s"></span><span class="ln" style="animation-delay:1.75s"><span class="dm">failed attempts</span><b class="red">16 357</b></span><span class="ln" style="animation-delay:2.00s"><span class="dm">countries</span><b>91</b></span><span class="ln" style="animation-delay:2.25s"><span class="pr">$</span> <span class="cur"></span></span></pre></div></div>
   <div class="cs-body">
    <div class="cs-top"><span class="cs-kick" data-i18n="p2_kick">Cybersécurité · Python</span><span class="badge oss" data-i18n="p2_status">Open source</span></div>
    <h3><a href="https://github.com/ilyas-sahmoudi/log_analyser_code" target="_blank" rel="noopener">Log Analyzer <span class="arr">↗</span></a></h3>
